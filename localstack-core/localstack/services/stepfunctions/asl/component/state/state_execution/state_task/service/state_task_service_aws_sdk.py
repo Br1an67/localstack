@@ -30,7 +30,7 @@ _SUPPORTED_INTEGRATION_PATTERNS: Final[set[ResourceCondition]] = {
 }
 
 # Defines bindings of lower-cased service names to the StepFunctions service name included in error messages.
-_SERVICE_ERROR_NAMES = {"dynamodb": "DynamoDb", "sfn": "Sfn"}
+_SERVICE_ERROR_NAMES = {"dynamodb": "DynamoDb", "rdsdata": "RdsData", "sfn": "Sfn"}
 
 
 class StateTaskServiceAwsSdk(StateTaskServiceCallback):

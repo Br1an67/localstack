@@ -58,6 +58,7 @@ class StateTaskService(StateTask, abc.ABC):
     resource: ServiceResource
 
     _SERVICE_NAME_SFN_TO_BOTO_OVERRIDES: Final[dict[str, str]] = {
+        "rdsdata": "rds-data",
         "sfn": "stepfunctions",
         "states": "stepfunctions",
     }
